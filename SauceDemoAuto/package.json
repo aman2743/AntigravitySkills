@@ -1,0 +1,17 @@
+{
+    "name": "saucedemo-automation",
+    "version": "1.0.0",
+    "description": "Playwright Automation for SauceDemo",
+    "scripts": {
+        "test": "npx playwright test"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@playwright/test": "^1.41.0",
+        "@types/node": "^20.11.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.3.3"
+    }
+}
